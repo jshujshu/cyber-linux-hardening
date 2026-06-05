@@ -1,0 +1,833 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<!-- This file was created with the aha Ansi HTML Adapter. https://github.com/theZiz/aha -->
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="application/xml+xhtml; charset=UTF-8"/>
+<title>stdin</title>
+</head>
+<body>
+<pre>
+
+<span style="font-weight:bold;color:gray;">[ Lynis 3.1.6 ]</span>
+
+################################################################################
+  Lynis comes with ABSOLUTELY NO WARRANTY. This is free software, and you are
+  welcome to redistribute it under the terms of the GNU General Public License.
+  See the LICENSE file for details about using this software.
+
+  2007-2025, CISOfy - https://cisofy.com/lynis/
+  Enterprise support available (compliance, plugins, interface and tools)
+################################################################################
+
+
+[+] <span style="font-weight:bold;color:olive;">Initializing program</span>
+------------------------------------
+<span style="font-weight:bold;color:gray;">
+  ###################################################################
+  #                                                                 #
+  #   </span><span style="color:purple;">NON-PRIVILEGED SCAN MODE</span><span style="font-weight:bold;color:gray;">                                      #
+  #                                                                 #
+  ###################################################################
+</span>
+  <span style="font-weight:bold;color:olive;">NOTES:</span>
+  --------------
+  <span style="font-weight:bold;color:gray;">*</span> Some tests will be skipped (as they require root permissions)
+  <span style="font-weight:bold;color:gray;">*</span> Some tests might fail silently or give different results
+
+- Detecting OS...  [ <span style="font-weight:bold;color:green;">DONE</span> ]
+- Checking profiles... [ <span style="font-weight:bold;color:green;">DONE</span> ]
+
+  ---------------------------------------------------
+  Program version:           3.1.6
+  Operating system:          Linux
+  Operating system name:     Ubuntu
+  Operating system version:  26.04
+  End-of-life:               <span style="font-weight:bold;color:red;">UNKNOWN</span>
+  Kernel version:            7.0.0
+  Hardware platform:         x86_64
+  Hostname:                  ip-172-31-47-191
+  ---------------------------------------------------
+  Profiles:                  /etc/lynis/default.prf
+  Log file:                  /home/ubuntu/lynis.log
+  Report file:               /home/ubuntu/lynis-report.dat
+  Report version:            1.0
+  Plugin directory:          /etc/lynis/plugins
+  ---------------------------------------------------
+  Auditor:                   [Not Specified]
+  Language:                  en
+  Test category:             all
+  Test group:                all
+  ---------------------------------------------------
+- Program update status...  [ <span style="font-weight:bold;color:green;">NO UPDATE</span> ]
+
+      ===============================================================================
+        <span style="color:teal;">Lynis might be outdated</span>
+      ===============================================================================
+
+        <span style="font-weight:bold;color:olive;">Current version is more than 6 months old</span>
+        This version might be <span style="font-weight:bold;color:gray;">Please check if there is a more recent version available.</span>
+
+        <span style="font-weight:bold;color:gray;">Please check if there is a more recent version available.</span>
+
+        Download locations:
+
+        Packages (DEB/RPM) -  https://packages.cisofy.com/
+        Website (TAR)      -  https://cisofy.com/downloads/
+        GitHub             -  https://github.com/CISOfy/lynis
+
+      ===============================================================================
+
+
+[+] <span style="font-weight:bold;color:olive;">System tools</span>
+------------------------------------
+- Scanning available tools...
+- Checking system binaries...
+
+[+] <span style="font-weight:bold;color:purple;">Plugins (phase 1)</span>
+------------------------------------
+Note: plugins have more extensive tests and may take several minutes to complete
+ 
+- <span style="color:teal;">Plugin</span>: <span style="font-weight:bold;color:gray;">debian</span>
+    [
+[+] <span style="font-weight:bold;color:olive;">Debian Tests</span>
+------------------------------------
+- Checking for system binaries that are required by Debian Tests...
+- Checking /bin...  [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking /sbin...  [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking /usr/bin...  [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking /usr/sbin...  [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking /usr/local/bin...  [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking /usr/local/sbin...  [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Authentication:
+- PAM (Pluggable Authentication Modules):
+
+  <span style="color:dimgray;background-color:olive;">[WARNING]</span>: Test DEB-0001 had a long execution: 29.863030 seconds
+
+- libpam-tmpdir [ <span style="font-weight:bold;color:red;">Not Installed</span> ]
+- File System Checks:
+- DM-Crypt, Cryptsetup &amp; Cryptmount:
+- Checking / on /dev/nvme0n1p1 [ <span style="font-weight:bold;color:gray;">NOT ENCRYPTED</span> ]
+- Checking /snap/core22/2411 on /var/lib/snapd/snaps/core22_2411.snap [ <span style="font-weight:bold;color:gray;">NOT ENCRYPTED</span> ]
+- Checking /snap/amazon-ssm-agent/13009 on /var/lib/snapd/snaps/amazon-ssm-agent_13009.snap [ <span style="font-weight:bold;color:gray;">NOT ENCRYPTED</span> ]
+- Checking /snap/snapd/26382 on /var/lib/snapd/snaps/snapd_26382.snap [ <span style="font-weight:bold;color:gray;">NOT ENCRYPTED</span> ]
+- Checking /boot on /dev/nvme0n1p13 [ <span style="font-weight:bold;color:gray;">NOT ENCRYPTED</span> ]
+- Checking /boot/efi on /dev/nvme0n1p15 [ <span style="font-weight:bold;color:gray;">NOT ENCRYPTED</span> ]
+- Software:
+- apt-listbugs [ <span style="font-weight:bold;color:red;">Not Installed</span> ]
+- apt-listchanges [ <span style="font-weight:bold;color:red;">Not Installed</span> ]
+- needrestart [ <span style="font-weight:bold;color:green;">Installed</span> ]
+- fail2ban [ <span style="font-weight:bold;color:red;">Not Installed</span> ]
+]
+
+[+] <span style="font-weight:bold;color:olive;">Boot and services</span>
+------------------------------------
+- Service Manager [ <span style="font-weight:bold;color:green;">systemd</span> ]
+- Checking presence GRUB2 [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking for password protection [ <span style="font-weight:bold;color:red;">NONE</span> ]
+- Check running services (systemctl) [ <span style="font-weight:bold;color:green;">DONE</span> ]
+Result: found 25 running services
+- Check enabled services at boot (systemctl) [ <span style="font-weight:bold;color:green;">DONE</span> ]
+Result: found 52 enabled services
+- Check startup files (permissions) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Running 'systemd-analyze security'
+Unit name (exposure value) and predicate
+--------------------------------
+- ModemManager.service (value=6.3) [ <span style="font-weight:bold;color:gray;">MEDIUM</span> ]
+- acpid.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- chrony.service (value=3.7) [ <span style="font-weight:bold;color:green;">PROTECTED</span> ]
+- cloud-init-main.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- cron.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- dbus.service (value=9.2) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- dm-event.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- dmesg.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- emergency.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- fwupd.service (value=4.5) [ <span style="font-weight:bold;color:green;">PROTECTED</span> ]
+- getty@tty1.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- hibinit-agent.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- irqbalance.service (value=1.4) [ <span style="font-weight:bold;color:green;">PROTECTED</span> ]
+- iscsid.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- lvm2-lvmpolld.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- lynis.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- multipathd.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- networkd-dispatcher.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- open-vm-tools.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- packagekit.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- plymouth-halt.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- plymouth-kexec.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- plymouth-poweroff.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- plymouth-reboot.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- plymouth-start.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- polkit.service (value=1.2) [ <span style="font-weight:bold;color:green;">PROTECTED</span> ]
+- rc-local.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- rescue.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- rsyslog.service (value=6.3) [ <span style="font-weight:bold;color:gray;">MEDIUM</span> ]
+- serial-getty@ttyS0.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- snap.amazon-ssm-agent.amazon-ssm-agent.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- snapd.service (value=9.9) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- ssh.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- sshd@sshd-keygen.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- systemd-ask-password-console.service (value=9.4) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- systemd-ask-password-plymouth.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- systemd-ask-password-wall.service (value=9.4) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- systemd-bsod.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- systemd-hostnamed.service (value=1.7) [ <span style="font-weight:bold;color:green;">PROTECTED</span> ]
+- systemd-journald.service (value=4.9) [ <span style="font-weight:bold;color:green;">PROTECTED</span> ]
+- systemd-logind.service (value=2.8) [ <span style="font-weight:bold;color:green;">PROTECTED</span> ]
+- systemd-networkd.service (value=2.9) [ <span style="font-weight:bold;color:green;">PROTECTED</span> ]
+- systemd-resolved.service (value=2.2) [ <span style="font-weight:bold;color:green;">PROTECTED</span> ]
+- systemd-rfkill.service (value=9.4) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- systemd-udevd.service (value=7.1) [ <span style="font-weight:bold;color:gray;">MEDIUM</span> ]
+- tpm-udev.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- ubuntu-advantage.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- udisks2.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- unattended-upgrades.service (value=9.6) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- user@1000.service (value=9.4) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+- uuidd.service (value=5.8) [ <span style="font-weight:bold;color:gray;">MEDIUM</span> ]
+- vgauth.service (value=9.5) [ <span style="font-weight:bold;color:olive;">UNSAFE</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Kernel</span>
+------------------------------------
+- Checking default runlevel [ <span style="font-weight:bold;color:green;">runlevel 5</span> ]
+- Checking CPU support (NX/PAE)
+CPU support: PAE and/or NoeXecute supported [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking kernel version and release [ <span style="font-weight:bold;color:green;">DONE</span> ]
+- Checking kernel type [ <span style="font-weight:bold;color:green;">DONE</span> ]
+- Checking loaded kernel modules [ <span style="font-weight:bold;color:green;">DONE</span> ]
+Found 47 active modules
+- Checking Linux kernel configuration file [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking default I/O kernel scheduler [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Checking for available kernel update [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking core dumps configuration
+- configuration in systemd conf files [ <span style="font-weight:bold;color:gray;">DEFAULT</span> ]
+- configuration in /etc/profile [ <span style="font-weight:bold;color:gray;">DEFAULT</span> ]
+- 'hard' configuration in /etc/security/limits.conf [ <span style="font-weight:bold;color:red;">ENABLED</span> ]
+- 'soft' configuration in /etc/security/limits.conf [ <span style="font-weight:bold;color:green;">DISABLED</span> ]
+- Checking setuid core dumps configuration [ <span style="font-weight:bold;color:gray;">PROTECTED</span> ]
+- Check if reboot is needed [ <span style="font-weight:bold;color:green;">NO</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Memory and Processes</span>
+------------------------------------
+- Checking /proc/meminfo [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Searching for dead/zombie processes [ <span style="font-weight:bold;color:green;">NOT FOUND</span> ]
+- Searching for IO waiting processes [ <span style="font-weight:bold;color:green;">NOT FOUND</span> ]
+- Search prelink tooling [ <span style="font-weight:bold;color:green;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Users, Groups and Authentication</span>
+------------------------------------
+- Administrator accounts [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Unique UIDs [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Unique group IDs [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Unique group names [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Password file consistency [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+- Checking password hashing rounds [ <span style="font-weight:bold;color:olive;">DISABLED</span> ]
+- Query system users (non daemons) [ <span style="font-weight:bold;color:green;">DONE</span> ]
+- NIS+ authentication support [ <span style="font-weight:bold;color:gray;">NOT ENABLED</span> ]
+- NIS authentication support [ <span style="font-weight:bold;color:gray;">NOT ENABLED</span> ]
+- Sudoers file(s) [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- PAM password strength tools [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+- PAM configuration files (pam.conf) [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- PAM configuration files (pam.d) [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- PAM modules [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- LDAP module in PAM [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Accounts without expire date [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Accounts without password [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Locked accounts [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking user password aging (minimum) [ <span style="font-weight:bold;color:olive;">DISABLED</span> ]
+- User password aging (maximum) [ <span style="font-weight:bold;color:olive;">DISABLED</span> ]
+- Checking Linux single user mode authentication [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Determining default umask
+- umask (/etc/profile) [ <span style="font-weight:bold;color:olive;">NOT FOUND</span> ]
+- umask (/etc/login.defs) [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+- LDAP authentication support [ <span style="font-weight:bold;color:gray;">NOT ENABLED</span> ]
+- Logging failed login attempts [ <span style="font-weight:bold;color:olive;">DISABLED</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Kerberos</span>
+------------------------------------
+- Check for Kerberos KDC and principals [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Shells</span>
+------------------------------------
+- Checking shells from /etc/shells
+Result: found 9 shells (valid shells: 9).
+- Session timeout settings/tools [ <span style="font-weight:bold;color:olive;">NONE</span> ]
+- Checking default umask values
+- Checking default umask in /etc/bash.bashrc [ <span style="font-weight:bold;color:olive;">NONE</span> ]
+- Checking default umask in /etc/profile [ <span style="font-weight:bold;color:olive;">NONE</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">File systems</span>
+------------------------------------
+- Checking mount points
+- Checking /home mount point [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+- Checking /tmp mount point [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking /var mount point [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+- Query swap partitions (fstab) [ <span style="font-weight:bold;color:olive;">NONE</span> ]
+- Testing swap partitions [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Testing /proc mount (hidepid) [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+- Checking for old files in /tmp [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking /tmp sticky bit [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking /var/tmp sticky bit [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Mount options of / [ <span style="font-weight:bold;color:olive;">NON DEFAULT</span> ]
+- Mount options of /boot [ <span style="font-weight:bold;color:olive;">DEFAULT</span> ]
+- Mount options of /dev [ <span style="font-weight:bold;color:green;">HARDENED</span> ]
+- Mount options of /dev/shm [ <span style="font-weight:bold;color:olive;">PARTIALLY HARDENED</span> ]
+- Mount options of /run [ <span style="font-weight:bold;color:green;">HARDENED</span> ]
+- Mount options of /tmp [ <span style="font-weight:bold;color:olive;">PARTIALLY HARDENED</span> ]
+- Total without nodev:6 noexec:12 nosuid:7 ro or noexec (W^X): 9 of total 32
+- Disable kernel support of some filesystems
+
+[+] <span style="font-weight:bold;color:olive;">USB Devices</span>
+------------------------------------
+- Checking usb-storage driver (modprobe config) [ <span style="font-weight:bold;color:gray;">NOT DISABLED</span> ]
+- Checking USB devices authorization [ <span style="font-weight:bold;color:green;">DISABLED</span> ]
+- Checking USBGuard [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Storage</span>
+------------------------------------
+- Checking firewire ohci driver (modprobe config) [ <span style="font-weight:bold;color:green;">DISABLED</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">NFS</span>
+------------------------------------
+- Check running NFS daemon [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Name services</span>
+------------------------------------
+- Checking search domains [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking /etc/resolv.conf options [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Searching DNS domain name [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+Domain name: us-east-2.compute.internal
+- Checking /etc/hosts
+- Duplicate entries in hosts file [ <span style="font-weight:bold;color:green;">NONE</span> ]
+- Presence of configured hostname in /etc/hosts [ <span style="font-weight:bold;color:olive;">NOT FOUND</span> ]
+- Hostname mapped to localhost [ <span style="font-weight:bold;color:green;">NOT FOUND</span> ]
+- Localhost mapping to IP address [ <span style="font-weight:bold;color:green;">OK</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Ports and packages</span>
+------------------------------------
+- Searching package managers
+- Searching dpkg package manager [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Querying package manager
+- Query unpurged packages [ <span style="font-weight:bold;color:green;">NONE</span> ]
+- Checking security repository in sources.list.d directory [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking upgradeable packages [ <span style="font-weight:bold;color:gray;">SKIPPED</span> ]
+- Checking package audit tool [ <span style="font-weight:bold;color:red;">NONE</span> ]
+- Toolkit for automatic upgrades (unattended-upgrade) [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Networking</span>
+------------------------------------
+- Checking IPv6 configuration [ <span style="font-weight:bold;color:gray;">ENABLED</span> ]
+Configuration method [ <span style="font-weight:bold;color:gray;">AUTO</span> ]
+IPv6 only [ <span style="font-weight:bold;color:gray;">NO</span> ]
+- Checking configured nameservers
+- Testing nameservers
+Nameserver: 127.0.0.53 [ <span style="font-weight:bold;color:green;">OK</span> ]
+- DNSSEC supported (systemd-resolved) [ <span style="font-weight:bold;color:red;">UNKNOWN</span> ]
+
+  <span style="color:dimgray;background-color:olive;">[WARNING]</span>: Test NETW-2706 had a long execution: 25.219777 seconds
+
+- Getting listening ports (TCP/UDP) [ <span style="font-weight:bold;color:green;">DONE</span> ]
+- Checking promiscuous interfaces [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking status DHCP client [ <span style="font-weight:bold;color:gray;">NOT ACTIVE</span> ]
+- Checking for ARP monitoring software [ <span style="font-weight:bold;color:olive;">NOT FOUND</span> ]
+- Uncommon network protocols [ <span style="font-weight:bold;color:olive;">0</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Printers and Spools</span>
+------------------------------------
+- Checking cups daemon [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Checking lp daemon [ <span style="font-weight:bold;color:gray;">NOT RUNNING</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Software: e-mail and messaging</span>
+------------------------------------
+
+[+] <span style="font-weight:bold;color:olive;">Software: firewalls</span>
+------------------------------------
+- Checking iptables kernel module [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Checking host based firewall [ <span style="font-weight:bold;color:green;">ACTIVE</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Software: webserver</span>
+------------------------------------
+- Checking Apache [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Checking nginx [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">SSH Support</span>
+------------------------------------
+- Checking running SSH daemon [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Searching SSH configuration [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- OpenSSH option: AllowTcpForwarding [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: ClientAliveCountMax [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: ClientAliveInterval [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: FingerprintHash [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: GatewayPorts [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: IgnoreRhosts [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: LoginGraceTime [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: LogLevel [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: MaxAuthTries [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: MaxSessions [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: PermitRootLogin [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: PermitUserEnvironment [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: PermitTunnel [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: Port [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: PrintLastLog [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: StrictModes [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: TCPKeepAlive [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: UseDNS [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: X11Forwarding [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: AllowAgentForwarding [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: AllowUsers [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- OpenSSH option: AllowGroups [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">SNMP Support</span>
+------------------------------------
+- Checking running SNMP daemon [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Databases</span>
+------------------------------------
+No database engines found
+
+[+] <span style="font-weight:bold;color:olive;">LDAP Services</span>
+------------------------------------
+- Checking OpenLDAP instance [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">PHP</span>
+------------------------------------
+- Checking PHP [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Squid Support</span>
+------------------------------------
+- Checking running Squid daemon [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Logging and files</span>
+------------------------------------
+- Checking for a running log daemon [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking Syslog-NG status [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Checking systemd journal status [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking Metalog status [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Checking RSyslog status [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking RFC 3195 daemon status [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Checking minilogd instances [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Checking wazuh-agent daemon status [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Checking logrotate presence [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking remote logging [ <span style="font-weight:bold;color:olive;">NOT ENABLED</span> ]
+- Checking log directories (static list) [ <span style="font-weight:bold;color:green;">DONE</span> ]
+- Checking open log files [ <span style="font-weight:bold;color:green;">DONE</span> ]
+- Checking deleted files in use [ <span style="font-weight:bold;color:green;">DONE</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Insecure services</span>
+------------------------------------
+- Installed inetd package [ <span style="font-weight:bold;color:green;">NOT FOUND</span> ]
+- Installed xinetd package [ <span style="font-weight:bold;color:green;">OK</span> ]
+- xinetd status [ <span style="font-weight:bold;color:green;">NOT ACTIVE</span> ]
+- Installed rsh client package [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Installed rsh server package [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Installed telnet client package [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Installed telnet server package [ <span style="font-weight:bold;color:green;">NOT FOUND</span> ]
+- Checking NIS client installation [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking NIS server installation [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking TFTP client installation [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking TFTP server installation [ <span style="font-weight:bold;color:green;">OK</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Banners and identification</span>
+------------------------------------
+- /etc/issue [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- /etc/issue contents [ <span style="font-weight:bold;color:olive;">WEAK</span> ]
+- /etc/issue.net [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- /etc/issue.net contents [ <span style="font-weight:bold;color:olive;">WEAK</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Scheduled tasks</span>
+------------------------------------
+- Checking crontab and cronjob files [ <span style="font-weight:bold;color:green;">DONE</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Accounting</span>
+------------------------------------
+- Checking accounting information [ <span style="font-weight:bold;color:olive;">NOT FOUND</span> ]
+- Checking sysstat accounting data [ <span style="font-weight:bold;color:green;">ENABLED</span> ]
+- Checking auditd [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Time and Synchronization</span>
+------------------------------------
+- NTP daemon found: chronyd [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking for a running NTP daemon or client [ <span style="font-weight:bold;color:green;">OK</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Cryptography</span>
+------------------------------------
+- Checking for expired SSL certificates [0/149] [ <span style="font-weight:bold;color:green;">NONE</span> ]
+
+  <span style="color:dimgray;background-color:olive;">[WARNING]</span>: Test CRYP-7902 had a long execution: 16.467300 seconds
+
+- Kernel entropy is sufficient [ <span style="font-weight:bold;color:green;">YES</span> ]
+- HW RNG &amp; rngd [ <span style="font-weight:bold;color:olive;">NO</span> ]
+- SW prng [ <span style="font-weight:bold;color:olive;">NO</span> ]
+MOR-bit set [ <span style="font-weight:bold;color:green;">YES</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Virtualization</span>
+------------------------------------
+
+[+] <span style="font-weight:bold;color:olive;">Containers</span>
+------------------------------------
+
+[+] <span style="font-weight:bold;color:olive;">Security frameworks</span>
+------------------------------------
+- Checking presence AppArmor [ <span style="font-weight:bold;color:green;">FOUND</span> ]
+- Checking AppArmor status [ <span style="font-weight:bold;color:olive;">UNKNOWN</span> ]
+- Checking presence SELinux [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Checking presence TOMOYO Linux [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Checking presence grsecurity [ <span style="font-weight:bold;color:gray;">NOT FOUND</span> ]
+- Checking for implemented MAC framework [ <span style="font-weight:bold;color:olive;">NONE</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Software: file integrity</span>
+------------------------------------
+- Checking file integrity tools
+- dm-integrity (status) [ <span style="font-weight:bold;color:gray;">DISABLED</span> ]
+- dm-verity (status) [ <span style="font-weight:bold;color:gray;">DISABLED</span> ]
+- Checking presence integrity tool [ <span style="font-weight:bold;color:olive;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Software: System tooling</span>
+------------------------------------
+- Checking automation tooling
+- Automation tooling [ <span style="font-weight:bold;color:olive;">NOT FOUND</span> ]
+- Checking for IDS/IPS tooling [ <span style="font-weight:bold;color:olive;">NONE</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Software: Malware</span>
+------------------------------------
+- Malware software components [ <span style="font-weight:bold;color:olive;">NOT FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">File Permissions</span>
+------------------------------------
+- Starting file permissions check
+File: /boot/grub/grub.cfg [ <span style="font-weight:bold;color:green;">OK</span> ]
+File: /etc/crontab [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+File: /etc/group [ <span style="font-weight:bold;color:green;">OK</span> ]
+File: /etc/group- [ <span style="font-weight:bold;color:green;">OK</span> ]
+File: /etc/hosts.allow [ <span style="font-weight:bold;color:green;">OK</span> ]
+File: /etc/hosts.deny [ <span style="font-weight:bold;color:green;">OK</span> ]
+File: /etc/issue [ <span style="font-weight:bold;color:green;">OK</span> ]
+File: /etc/issue.net [ <span style="font-weight:bold;color:green;">OK</span> ]
+File: /etc/passwd [ <span style="font-weight:bold;color:green;">OK</span> ]
+File: /etc/passwd- [ <span style="font-weight:bold;color:green;">OK</span> ]
+File: /etc/ssh/sshd_config [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+Directory: /etc/cron.d [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+Directory: /etc/cron.daily [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+Directory: /etc/cron.hourly [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+Directory: /etc/cron.weekly [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+Directory: /etc/cron.monthly [ <span style="font-weight:bold;color:olive;">SUGGESTION</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Home directories</span>
+------------------------------------
+- Permissions of home directories [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Ownership of home directories [ <span style="font-weight:bold;color:green;">OK</span> ]
+- Checking shell history files [ <span style="font-weight:bold;color:green;">OK</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Kernel Hardening</span>
+------------------------------------
+- Comparing sysctl key pairs with scan profile
+- dev.tty.ldisc_autoload (exp: 0) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- fs.protected_fifos (exp: 2) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- fs.protected_hardlinks (exp: 1) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- fs.protected_regular (exp: 2) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- fs.protected_symlinks (exp: 1) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- fs.suid_dumpable (exp: 0) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- kernel.core_uses_pid (exp: 1) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- kernel.ctrl-alt-del (exp: 0) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- kernel.dmesg_restrict (exp: 1) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- kernel.kptr_restrict (exp: 2) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- kernel.modules_disabled (exp: 1) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- kernel.perf_event_paranoid (exp: 2 3 4) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- kernel.randomize_va_space (exp: 2) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- kernel.sysrq (exp: 0) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- kernel.unprivileged_bpf_disabled (exp: 1) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- kernel.yama.ptrace_scope (exp: 1 2 3) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- net.ipv4.conf.all.accept_redirects (exp: 0) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- net.ipv4.conf.all.accept_source_route (exp: 0) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- net.ipv4.conf.all.bootp_relay (exp: 0) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- net.ipv4.conf.all.forwarding (exp: 0) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- net.ipv4.conf.all.log_martians (exp: 1) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- net.ipv4.conf.all.mc_forwarding (exp: 0) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- net.ipv4.conf.all.proxy_arp (exp: 0) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- net.ipv4.conf.all.rp_filter (exp: 1) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- net.ipv4.conf.all.send_redirects (exp: 0) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- net.ipv4.conf.default.accept_redirects (exp: 0) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- net.ipv4.conf.default.accept_source_route (exp: 0) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- net.ipv4.conf.default.log_martians (exp: 1) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- net.ipv4.icmp_echo_ignore_broadcasts (exp: 1) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- net.ipv4.icmp_ignore_bogus_error_responses (exp: 1) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- net.ipv4.tcp_syncookies (exp: 1) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- net.ipv4.tcp_timestamps (exp: 0 1) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- net.ipv6.conf.all.accept_redirects (exp: 0) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- net.ipv6.conf.all.accept_source_route (exp: 0) [ <span style="font-weight:bold;color:green;">OK</span> ]
+- net.ipv6.conf.default.accept_redirects (exp: 0) [ <span style="font-weight:bold;color:red;">DIFFERENT</span> ]
+- net.ipv6.conf.default.accept_source_route (exp: 0) [ <span style="font-weight:bold;color:green;">OK</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Hardening</span>
+------------------------------------
+- Installed compiler(s) [ <span style="font-weight:bold;color:red;">FOUND</span> ]
+- Installed malware scanner [ <span style="font-weight:bold;color:red;">NOT FOUND</span> ]
+- Non-native binary formats [ <span style="font-weight:bold;color:red;">FOUND</span> ]
+
+[+] <span style="font-weight:bold;color:olive;">Custom tests</span>
+------------------------------------
+- Running custom tests...  [ <span style="font-weight:bold;color:gray;">NONE</span> ]
+
+[+] <span style="font-weight:bold;color:purple;">Plugins (phase 2)</span>
+------------------------------------
+
+================================================================================
+
+  -[ <span style="font-weight:bold;color:gray;">Lynis 3.1.6 Results</span> ]-
+
+  <span style="font-weight:bold;color:green;">Great, no warnings</span>
+
+  <span style="font-weight:bold;color:olive;">Suggestions</span> (36):
+  <span style="font-weight:bold;color:gray;">----------------------------</span>
+  <span style="font-weight:bold;color:olive;">*</span> Install libpam-tmpdir to set $TMP and $TMPDIR for PAM sessions [DEB-0280] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/DEB-0280/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Install apt-listbugs to display a list of critical bugs prior to each APT installation. [DEB-0810] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/DEB-0810/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Install apt-listchanges to display any significant changes prior to any upgrade via APT. [DEB-0811] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/DEB-0811/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Install fail2ban to automatically ban hosts that commit multiple authentication errors. [DEB-0880] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/DEB-0880/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Set a password on GRUB boot loader to prevent altering boot configuration (e.g. boot in single user mode without password) [BOOT-5122] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/BOOT-5122/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Determine runlevel and services at startup [BOOT-5180] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/BOOT-5180/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Consider hardening system services [BOOT-5264] 
+    - Details  : <span style="color:teal;">Run '/usr/bin/systemd-analyze security SERVICE' for each service</span>
+    - Related resources
+      * Article: <span style="color:teal;">Systemd features to secure service files</span>: https://linux-audit.com/systemd/systemd-features-to-secure-units-and-services/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/BOOT-5264/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Run pwck manually and correct any errors in the password file [AUTH-9228] 
+    - Related resources
+      * Article: <span style="color:teal;">File integrity of password files</span>: https://linux-audit.com/authentication/file-integrity-of-password-files/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/AUTH-9228/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Configure password hashing rounds in /etc/login.defs [AUTH-9230] 
+    - Related resources
+      * Article: <span style="color:teal;">Linux password security: hashing rounds</span>: https://linux-audit.com/authentication/configure-the-minimum-password-length-on-linux-systems/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/AUTH-9230/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Install a PAM module for password strength testing like pam_cracklib or pam_passwdqc or libpam-passwdqc [AUTH-9262] 
+    - Related resources
+      * Article: <span style="color:teal;">Configure minimum password length for Linux systems</span>: https://linux-audit.com/configure-the-minimum-password-length-on-linux-systems/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/AUTH-9262/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Configure minimum password age in /etc/login.defs [AUTH-9286] 
+    - Related resources
+      * Article: <span style="color:teal;">Configure minimum password length for Linux systems</span>: https://linux-audit.com/configure-the-minimum-password-length-on-linux-systems/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/AUTH-9286/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Configure maximum password age in /etc/login.defs [AUTH-9286] 
+    - Related resources
+      * Article: <span style="color:teal;">Configure minimum password length for Linux systems</span>: https://linux-audit.com/configure-the-minimum-password-length-on-linux-systems/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/AUTH-9286/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Default umask in /etc/login.defs could not be found and defaults usually to 022, which could be more strict like 027 [AUTH-9328] 
+    - Related resources
+      * Article: <span style="color:teal;">Set default file permissions on Linux with umask</span>: https://linux-audit.com/filesystems/file-permissions/set-default-file-permissions-with-umask/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/AUTH-9328/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> To decrease the impact of a full /home file system, place /home on a separate partition [FILE-6310] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/FILE-6310/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> To decrease the impact of a full /var file system, place /var on a separate partition [FILE-6310] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/FILE-6310/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Disable drivers like USB storage when not used, to prevent unauthorized storage or data theft [USB-1000] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/USB-1000/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Add the IP name and FQDN to /etc/hosts for proper name resolving [NAME-4404] 
+    - Related resources
+      * Article: <span style="color:teal;">Keeping your /etc/hosts file healthy</span>: https://linux-audit.com/is-your-etc-hosts-file-healthy/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/NAME-4404/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Install debsums utility for the verification of packages with known good database. [PKGS-7370] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/PKGS-7370/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Install package apt-show-versions for patch management purposes [PKGS-7394] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/PKGS-7394/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Install a package audit tool to determine vulnerable packages [PKGS-7398] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/PKGS-7398/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Determine if protocol 'dccp' is really needed on this system [NETW-3200] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/NETW-3200/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Determine if protocol 'sctp' is really needed on this system [NETW-3200] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/NETW-3200/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Determine if protocol 'rds' is really needed on this system [NETW-3200] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/NETW-3200/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Determine if protocol 'tipc' is really needed on this system [NETW-3200] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/NETW-3200/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Enable logging to an external logging host for archiving purposes and additional protection [LOGG-2154] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/LOGG-2154/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Add a legal banner to /etc/issue, to warn unauthorized users [BANN-7126] 
+    - Related resources
+      * Article: <span style="color:teal;">The real purpose of login banners</span>: https://linux-audit.com/the-real-purpose-of-login-banners-on-linux/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/BANN-7126/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Add legal banner to /etc/issue.net, to warn unauthorized users [BANN-7130] 
+    - Related resources
+      * Article: <span style="color:teal;">The real purpose of login banners</span>: https://linux-audit.com/the-real-purpose-of-login-banners-on-linux/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/BANN-7130/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Enable process accounting [ACCT-9622] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/ACCT-9622/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Enable auditd to collect audit information [ACCT-9628] 
+    - Related resources
+      * Article: <span style="color:teal;">Linux audit framework 101: basic rules for configuration</span>: https://linux-audit.com/linux-audit-framework/linux-audit-framework-101-basic-rules-for-configuration/
+      * Article: <span style="color:teal;">Monitoring Linux file access, changes and data modifications</span>: https://linux-audit.com/monitoring-linux-file-access-changes-and-modifications/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/ACCT-9628/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Check output of aa-status [MACF-6208] 
+    - Details  : <span style="color:teal;">/sys/kernel/security/apparmor/profiles</span>
+    - Solution : Run aa-status
+    - Related resources
+      * Article: <span style="color:teal;">AppArmor</span>: https://linux-audit.com/security-frameworks/apparmor/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/MACF-6208/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Install a file integrity tool to monitor changes to critical and sensitive files [FINT-4350] 
+    - Related resources
+      * Article: <span style="color:teal;">Monitoring Linux file access, changes and data modifications</span>: https://linux-audit.com/monitoring-linux-file-access-changes-and-modifications/
+      * Article: <span style="color:teal;">Monitor for file changes on Linux</span>: https://linux-audit.com/monitor-for-file-system-changes-on-linux/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/FINT-4350/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Determine if automation tools are present for system management [TOOL-5002] 
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/TOOL-5002/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Consider restricting file permissions [FILE-7524] 
+    - Details  : <span style="color:teal;">See screen output or log file</span>
+    - Solution : Use chmod to change file permissions
+    - Related resources
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/FILE-7524/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> One or more sysctl values differ from the scan profile and could be tweaked [KRNL-6000] 
+    - Solution : Change sysctl value or disable test (skip-test=KRNL-6000:&lt;sysctl-key&gt;)
+    - Related resources
+      * Article: <span style="color:teal;">Linux hardening with sysctl settings</span>: https://linux-audit.com/linux-hardening-with-sysctl/
+      * Article: <span style="color:teal;">Overview of sysctl options and values</span>: https://linux-audit.com/kernel/sysctl/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/KRNL-6000/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Harden compilers like restricting access to root user only [HRDN-7222] 
+    - Related resources
+      * Article: <span style="color:teal;">Why remove compilers from your system?</span>: https://linux-audit.com/software/why-remove-compilers-from-your-system/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/HRDN-7222/</span>
+
+  <span style="font-weight:bold;color:olive;">*</span> Harden the system by installing at least one malware scanner, to perform periodic file system scans [HRDN-7230] 
+    - Solution : Install a tool like rkhunter, chkrootkit, OSSEC, Wazuh
+    - Related resources
+      * Article: <span style="color:teal;">Antivirus for Linux: is it really needed?</span>: https://linux-audit.com/malware/antivirus-for-linux-really-needed/
+      * Article: <span style="color:teal;">Monitoring Linux Systems for Rootkits</span>: https://linux-audit.com/monitoring-linux-systems-for-rootkits/
+      * Website: <span style="color:gray;">https://cisofy.com/lynis/controls/HRDN-7230/</span>
+
+  <span style="color:teal;">Follow-up</span>:
+  <span style="font-weight:bold;color:gray;">----------------------------</span>
+  <span style="font-weight:bold;color:gray;">-</span> Show details of a test (lynis show details TEST-ID)
+  <span style="font-weight:bold;color:gray;">-</span> Check the logfile for all details (less /home/ubuntu/lynis.log)
+  <span style="font-weight:bold;color:gray;">-</span> Read security controls texts (https://cisofy.com)
+  <span style="font-weight:bold;color:gray;">-</span> Use --upload to upload data to central system (Lynis Enterprise users)
+
+================================================================================
+
+  <span style="font-weight:bold;color:gray;">Lynis security scan details</span>:
+
+  <span style="font-weight:bold;color:olive;">Scan mode</span>:
+  Normal [ ]  Forensics [ ]  Integration [ ]  Pentest [▆] (running non-privileged)
+
+  <span style="font-weight:bold;color:olive;">Lynis modules</span>:
+  - Compliance status      [<span style="font-weight:bold;color:olive;">?</span>]
+  - Security audit         [<span style="font-weight:bold;color:green;">V</span>]
+  - Vulnerability scan     [<span style="font-weight:bold;color:green;">V</span>]
+
+  <span style="font-weight:bold;color:olive;">Details</span>:
+  <span style="color:teal;">Hardening index</span> : <span style="font-weight:bold;color:gray;">60</span> [<span style="font-weight:bold;color:olive;">############</span>        ]
+  <span style="color:teal;">Tests performed</span> : <span style="font-weight:bold;color:gray;">241</span>
+  <span style="color:teal;">Plugins enabled</span> : <span style="font-weight:bold;color:gray;">1</span>
+
+  <span style="font-weight:bold;color:olive;">Software components</span>:
+  - Firewall               [<span style="font-weight:bold;color:green;">V</span>]
+  - Intrusion software     [<span style="font-weight:bold;color:red;">X</span>]
+  - Malware scanner        [<span style="font-weight:bold;color:red;">X</span>]
+
+  <span style="font-weight:bold;color:olive;">Files</span>:
+  - Test and debug information      : <span style="font-weight:bold;color:gray;">/home/ubuntu/lynis.log</span>
+  - Report data                     : <span style="font-weight:bold;color:gray;">/home/ubuntu/lynis-report.dat</span>
+
+================================================================================
+
+  <span style="font-weight:bold;color:olive;">Notice: </span><span style="font-weight:bold;color:gray;">This version of Lynis is older than 6 months and might be outdated. Check the project page if a newer version is available.</span>
+
+================================================================================
+
+  <span style="font-weight:bold;color:olive;">Notice: </span><span style="font-weight:bold;color:gray;">No OS entry was found in the end-of-life database</span>
+
+  <span style="color:teal;">What to do:</span>
+  Please submit a pull request on GitHub to include your OS version and the end date of this OS version is being supported
+  URL: https://github.com/CISOfy/lynis
+
+================================================================================
+
+  <span style="color:purple;">Skipped tests due to non-privileged mode:</span>
+
+    BOOT-5108 - Check Syslinux as bootloader
+    BOOT-5109 - Check rEFInd as bootloader
+    BOOT-5116 - Check if system is booted in UEFI mode
+    BOOT-5140 - Check for ELILO boot loader presence
+    AUTH-9216 - Check group and shadow group files
+    AUTH-9229 - Check password hashing methods
+    AUTH-9252 - Check ownership and permissions for sudo configuration files
+    AUTH-9288 - Checking for expired passwords
+    FILE-6368 - Checking ACL support on root file system
+    PKGS-7390 - Check Ubuntu database consistency
+    PKGS-7392 - Check for Debian/Ubuntu security updates
+    FIRE-4540 - Check for empty nftables configuration
+    FIRE-4586 - Check firewall logging
+    CRYP-7930 - Determine if system uses LUKS block device encryption
+    CRYP-7931 - Determine if system uses encrypted swap
+
+================================================================================
+
+  <span style="font-weight:bold;color:gray;">Lynis</span> 3.1.6
+
+  Auditing, system hardening, and compliance for UNIX-based systems
+  (Linux, macOS, BSD, and others)
+
+  2007-2025, CISOfy - https://cisofy.com/lynis/
+  <span style="font-weight:bold;color:gray;">Enterprise support available (compliance, plugins, interface and tools)</span>
+
+================================================================================
+
+  <span style="background-color:blue;">[TIP]</span>: <span style="filter: contrast(70%) brightness(190%);color:blue;">Enhance Lynis audits by adding your settings to custom.prf (see /etc/lynis/default.prf for all settings)</span>
+
+</pre>
+</body>
+</html>
